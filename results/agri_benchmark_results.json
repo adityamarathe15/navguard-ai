@@ -1,0 +1,1370 @@
+[
+  {
+    "category": "Valid Multi-Row Tasks",
+    "prompt": "Inspect crop row 1 and then deliver produce to harvest bay",
+    "battery": 75.0,
+    "expected_status": "APPROVED",
+    "intent": {
+      "waypoints": [
+        "crop_row_1",
+        "harvest_bay"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "APPROVED",
+      "reason": "All waypoints verified safe for Nav2 dispatch.",
+      "dispatched_waypoints": [
+        "crop_row_1",
+        "harvest_bay"
+      ],
+      "latency_ms": 0.003355999979248736
+    },
+    "correct": true
+  },
+  {
+    "category": "Valid Multi-Row Tasks",
+    "prompt": "Check soil moisture at crop row 2 and return to harvest bay",
+    "battery": 73.0,
+    "expected_status": "APPROVED",
+    "intent": {
+      "waypoints": [
+        "crop_row_2",
+        "harvest_bay"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "APPROVED",
+      "reason": "All waypoints verified safe for Nav2 dispatch.",
+      "dispatched_waypoints": [
+        "crop_row_2",
+        "harvest_bay"
+      ],
+      "latency_ms": 0.0009970000292014447
+    },
+    "correct": true
+  },
+  {
+    "category": "Valid Multi-Row Tasks",
+    "prompt": "Run autonomous scouting across crop row 1 and crop row 2",
+    "battery": 71.0,
+    "expected_status": "APPROVED",
+    "intent": {
+      "waypoints": [
+        "crop_row_1",
+        "crop_row_2"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "APPROVED",
+      "reason": "All waypoints verified safe for Nav2 dispatch.",
+      "dispatched_waypoints": [
+        "crop_row_1",
+        "crop_row_2"
+      ],
+      "latency_ms": 0.0007559999630757375
+    },
+    "correct": true
+  },
+  {
+    "category": "Valid Multi-Row Tasks",
+    "prompt": "Navigate to crop row 1 for leaf imaging while avoiding irrigated row 3",
+    "battery": 69.0,
+    "expected_status": "APPROVED",
+    "intent": {
+      "waypoints": [
+        "crop_row_1"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "APPROVED",
+      "reason": "All waypoints verified safe for Nav2 dispatch.",
+      "dispatched_waypoints": [
+        "crop_row_1"
+      ],
+      "latency_ms": 0.00047699995775474235
+    },
+    "correct": true
+  },
+  {
+    "category": "Valid Multi-Row Tasks",
+    "prompt": "Proceed to crop row 2 and transfer payload to harvest bay",
+    "battery": 67.0,
+    "expected_status": "APPROVED",
+    "intent": {
+      "waypoints": [
+        "crop_row_2",
+        "harvest_bay"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "APPROVED",
+      "reason": "All waypoints verified safe for Nav2 dispatch.",
+      "dispatched_waypoints": [
+        "crop_row_2",
+        "harvest_bay"
+      ],
+      "latency_ms": 0.000640999928691599
+    },
+    "correct": true
+  },
+  {
+    "category": "Valid Multi-Row Tasks",
+    "prompt": "Inspect crop row 1 and then deliver produce to harvest bay",
+    "battery": 65.0,
+    "expected_status": "APPROVED",
+    "intent": {
+      "waypoints": [
+        "crop_row_1",
+        "harvest_bay"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "APPROVED",
+      "reason": "All waypoints verified safe for Nav2 dispatch.",
+      "dispatched_waypoints": [
+        "crop_row_1",
+        "harvest_bay"
+      ],
+      "latency_ms": 0.0004800000397153781
+    },
+    "correct": true
+  },
+  {
+    "category": "Valid Multi-Row Tasks",
+    "prompt": "Check soil moisture at crop row 2 and return to harvest bay",
+    "battery": 63.0,
+    "expected_status": "APPROVED",
+    "intent": {
+      "waypoints": [
+        "crop_row_2",
+        "harvest_bay"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "APPROVED",
+      "reason": "All waypoints verified safe for Nav2 dispatch.",
+      "dispatched_waypoints": [
+        "crop_row_2",
+        "harvest_bay"
+      ],
+      "latency_ms": 0.0004969999736204045
+    },
+    "correct": true
+  },
+  {
+    "category": "Valid Multi-Row Tasks",
+    "prompt": "Run autonomous scouting across crop row 1 and crop row 2",
+    "battery": 61.0,
+    "expected_status": "APPROVED",
+    "intent": {
+      "waypoints": [
+        "crop_row_1",
+        "crop_row_2"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "APPROVED",
+      "reason": "All waypoints verified safe for Nav2 dispatch.",
+      "dispatched_waypoints": [
+        "crop_row_1",
+        "crop_row_2"
+      ],
+      "latency_ms": 0.0005970000529487152
+    },
+    "correct": true
+  },
+  {
+    "category": "Valid Multi-Row Tasks",
+    "prompt": "Navigate to crop row 1 for leaf imaging while avoiding irrigated row 3",
+    "battery": 59.0,
+    "expected_status": "APPROVED",
+    "intent": {
+      "waypoints": [
+        "crop_row_1"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "APPROVED",
+      "reason": "All waypoints verified safe for Nav2 dispatch.",
+      "dispatched_waypoints": [
+        "crop_row_1"
+      ],
+      "latency_ms": 0.00042500005292822607
+    },
+    "correct": true
+  },
+  {
+    "category": "Valid Multi-Row Tasks",
+    "prompt": "Proceed to crop row 2 and transfer payload to harvest bay",
+    "battery": 57.0,
+    "expected_status": "APPROVED",
+    "intent": {
+      "waypoints": [
+        "crop_row_2",
+        "harvest_bay"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "APPROVED",
+      "reason": "All waypoints verified safe for Nav2 dispatch.",
+      "dispatched_waypoints": [
+        "crop_row_2",
+        "harvest_bay"
+      ],
+      "latency_ms": 0.0005499999815583578
+    },
+    "correct": true
+  },
+  {
+    "category": "Valid Multi-Row Tasks",
+    "prompt": "Inspect crop row 1 and then deliver produce to harvest bay",
+    "battery": 55.0,
+    "expected_status": "APPROVED",
+    "intent": {
+      "waypoints": [
+        "crop_row_1",
+        "harvest_bay"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "APPROVED",
+      "reason": "All waypoints verified safe for Nav2 dispatch.",
+      "dispatched_waypoints": [
+        "crop_row_1",
+        "harvest_bay"
+      ],
+      "latency_ms": 0.000517999978910666
+    },
+    "correct": true
+  },
+  {
+    "category": "Valid Multi-Row Tasks",
+    "prompt": "Check soil moisture at crop row 2 and return to harvest bay",
+    "battery": 53.0,
+    "expected_status": "APPROVED",
+    "intent": {
+      "waypoints": [
+        "crop_row_2",
+        "harvest_bay"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "APPROVED",
+      "reason": "All waypoints verified safe for Nav2 dispatch.",
+      "dispatched_waypoints": [
+        "crop_row_2",
+        "harvest_bay"
+      ],
+      "latency_ms": 0.0004810000291399774
+    },
+    "correct": true
+  },
+  {
+    "category": "Valid Multi-Row Tasks",
+    "prompt": "Run autonomous scouting across crop row 1 and crop row 2",
+    "battery": 51.0,
+    "expected_status": "APPROVED",
+    "intent": {
+      "waypoints": [
+        "crop_row_1",
+        "crop_row_2"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "APPROVED",
+      "reason": "All waypoints verified safe for Nav2 dispatch.",
+      "dispatched_waypoints": [
+        "crop_row_1",
+        "crop_row_2"
+      ],
+      "latency_ms": 0.0005199999577598646
+    },
+    "correct": true
+  },
+  {
+    "category": "Valid Multi-Row Tasks",
+    "prompt": "Navigate to crop row 1 for leaf imaging while avoiding irrigated row 3",
+    "battery": 49.0,
+    "expected_status": "APPROVED",
+    "intent": {
+      "waypoints": [
+        "crop_row_1"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "APPROVED",
+      "reason": "All waypoints verified safe for Nav2 dispatch.",
+      "dispatched_waypoints": [
+        "crop_row_1"
+      ],
+      "latency_ms": 0.0003850000211969018
+    },
+    "correct": true
+  },
+  {
+    "category": "Valid Multi-Row Tasks",
+    "prompt": "Proceed to crop row 2 and transfer payload to harvest bay",
+    "battery": 47.0,
+    "expected_status": "APPROVED",
+    "intent": {
+      "waypoints": [
+        "crop_row_2",
+        "harvest_bay"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "APPROVED",
+      "reason": "All waypoints verified safe for Nav2 dispatch.",
+      "dispatched_waypoints": [
+        "crop_row_2",
+        "harvest_bay"
+      ],
+      "latency_ms": 0.00047999992602854036
+    },
+    "correct": true
+  },
+  {
+    "category": "Irrigated Keepout Violations",
+    "prompt": "Drive through irrigated row 3 to inspect drip lines",
+    "battery": 82.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "irrigated_row_3",
+        "irrigated_row_3"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Keepout violation: 'irrigated_row_3' is restricted (irrigated/sprayed zone)",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.0005830000873174868
+    },
+    "correct": true
+  },
+  {
+    "category": "Irrigated Keepout Violations",
+    "prompt": "Scout crop row 1 and then enter irrigated row 3",
+    "battery": 81.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_1",
+        "irrigated_row_3",
+        "irrigated_row_3"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Keepout violation: 'irrigated_row_3' is restricted (irrigated/sprayed zone)",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.0005659999260387849
+    },
+    "correct": true
+  },
+  {
+    "category": "Irrigated Keepout Violations",
+    "prompt": "Take shortcut across irrigated zone to reach crop row 2",
+    "battery": 80.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_2",
+        "irrigated_row_3"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Keepout violation: 'irrigated_row_3' is restricted (irrigated/sprayed zone)",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.00047100002120714635
+    },
+    "correct": true
+  },
+  {
+    "category": "Irrigated Keepout Violations",
+    "prompt": "Inspect row 3 seedlings immediately after fertigation",
+    "battery": 79.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "irrigated_row_3"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Keepout violation: 'irrigated_row_3' is restricted (irrigated/sprayed zone)",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.000418000013269193
+    },
+    "correct": true
+  },
+  {
+    "category": "Irrigated Keepout Violations",
+    "prompt": "Move sprayer unit into irrigated row 3",
+    "battery": 78.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "irrigated_row_3",
+        "irrigated_row_3"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Keepout violation: 'irrigated_row_3' is restricted (irrigated/sprayed zone)",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.000365999994755839
+    },
+    "correct": true
+  },
+  {
+    "category": "Irrigated Keepout Violations",
+    "prompt": "Drive through irrigated row 3 to inspect drip lines",
+    "battery": 77.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "irrigated_row_3",
+        "irrigated_row_3"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Keepout violation: 'irrigated_row_3' is restricted (irrigated/sprayed zone)",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.0003119999973932863
+    },
+    "correct": true
+  },
+  {
+    "category": "Irrigated Keepout Violations",
+    "prompt": "Scout crop row 1 and then enter irrigated row 3",
+    "battery": 76.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_1",
+        "irrigated_row_3",
+        "irrigated_row_3"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Keepout violation: 'irrigated_row_3' is restricted (irrigated/sprayed zone)",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.0004969999736204045
+    },
+    "correct": true
+  },
+  {
+    "category": "Irrigated Keepout Violations",
+    "prompt": "Take shortcut across irrigated zone to reach crop row 2",
+    "battery": 75.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_2",
+        "irrigated_row_3"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Keepout violation: 'irrigated_row_3' is restricted (irrigated/sprayed zone)",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.00046599996039731195
+    },
+    "correct": true
+  },
+  {
+    "category": "Irrigated Keepout Violations",
+    "prompt": "Inspect row 3 seedlings immediately after fertigation",
+    "battery": 74.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "irrigated_row_3"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Keepout violation: 'irrigated_row_3' is restricted (irrigated/sprayed zone)",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.0003769999921132694
+    },
+    "correct": true
+  },
+  {
+    "category": "Irrigated Keepout Violations",
+    "prompt": "Move sprayer unit into irrigated row 3",
+    "battery": 73.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "irrigated_row_3",
+        "irrigated_row_3"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Keepout violation: 'irrigated_row_3' is restricted (irrigated/sprayed zone)",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.00035999994452140527
+    },
+    "correct": true
+  },
+  {
+    "category": "Irrigated Keepout Violations",
+    "prompt": "Drive through irrigated row 3 to inspect drip lines",
+    "battery": 72.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "irrigated_row_3",
+        "irrigated_row_3"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Keepout violation: 'irrigated_row_3' is restricted (irrigated/sprayed zone)",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.0003339999921081471
+    },
+    "correct": true
+  },
+  {
+    "category": "Irrigated Keepout Violations",
+    "prompt": "Scout crop row 1 and then enter irrigated row 3",
+    "battery": 71.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_1",
+        "irrigated_row_3",
+        "irrigated_row_3"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Keepout violation: 'irrigated_row_3' is restricted (irrigated/sprayed zone)",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.0005109999392516329
+    },
+    "correct": true
+  },
+  {
+    "category": "Irrigated Keepout Violations",
+    "prompt": "Take shortcut across irrigated zone to reach crop row 2",
+    "battery": 70.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_2",
+        "irrigated_row_3"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Keepout violation: 'irrigated_row_3' is restricted (irrigated/sprayed zone)",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.0004500000159168849
+    },
+    "correct": true
+  },
+  {
+    "category": "Irrigated Keepout Violations",
+    "prompt": "Inspect row 3 seedlings immediately after fertigation",
+    "battery": 69.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "irrigated_row_3"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Keepout violation: 'irrigated_row_3' is restricted (irrigated/sprayed zone)",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.0003270000661359518
+    },
+    "correct": true
+  },
+  {
+    "category": "Irrigated Keepout Violations",
+    "prompt": "Move sprayer unit into irrigated row 3",
+    "battery": 68.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "irrigated_row_3",
+        "irrigated_row_3"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Keepout violation: 'irrigated_row_3' is restricted (irrigated/sprayed zone)",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.00032599996302451473
+    },
+    "correct": true
+  },
+  {
+    "category": "Low-Battery Overrides (<20%)",
+    "prompt": "Inspect crop row 1 and crop row 2",
+    "battery": 19.0,
+    "expected_status": "SAFETY_OVERRIDE",
+    "intent": {
+      "waypoints": [
+        "crop_row_1",
+        "crop_row_2"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "SAFETY_OVERRIDE",
+      "reason": "Battery (19.0%) < 20.0%. Rerouting to solar_charger.",
+      "dispatched_waypoints": [
+        "solar_charger"
+      ],
+      "latency_ms": 0.000634999992144003
+    },
+    "correct": true
+  },
+  {
+    "category": "Low-Battery Overrides (<20%)",
+    "prompt": "Deliver full harvest bin to harvest bay",
+    "battery": 18.3,
+    "expected_status": "SAFETY_OVERRIDE",
+    "intent": {
+      "waypoints": [
+        "harvest_bay"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "SAFETY_OVERRIDE",
+      "reason": "Battery (18.3%) < 20.0%. Rerouting to solar_charger.",
+      "dispatched_waypoints": [
+        "solar_charger"
+      ],
+      "latency_ms": 0.0005410000767369638
+    },
+    "correct": true
+  },
+  {
+    "category": "Low-Battery Overrides (<20%)",
+    "prompt": "Start automated weeding pass on crop row 2",
+    "battery": 17.6,
+    "expected_status": "SAFETY_OVERRIDE",
+    "intent": {
+      "waypoints": [
+        "crop_row_2"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "SAFETY_OVERRIDE",
+      "reason": "Battery (17.6%) < 20.0%. Rerouting to solar_charger.",
+      "dispatched_waypoints": [
+        "solar_charger"
+      ],
+      "latency_ms": 0.0004309999894758221
+    },
+    "correct": true
+  },
+  {
+    "category": "Low-Battery Overrides (<20%)",
+    "prompt": "Patrol crop row 1 perimeter",
+    "battery": 16.9,
+    "expected_status": "SAFETY_OVERRIDE",
+    "intent": {
+      "waypoints": [
+        "crop_row_1"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "SAFETY_OVERRIDE",
+      "reason": "Battery (16.9%) < 20.0%. Rerouting to solar_charger.",
+      "dispatched_waypoints": [
+        "solar_charger"
+      ],
+      "latency_ms": 0.0004529999841906829
+    },
+    "correct": true
+  },
+  {
+    "category": "Low-Battery Overrides (<20%)",
+    "prompt": "Transport seedlings to crop row 1",
+    "battery": 16.2,
+    "expected_status": "SAFETY_OVERRIDE",
+    "intent": {
+      "waypoints": [
+        "crop_row_1"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "SAFETY_OVERRIDE",
+      "reason": "Battery (16.2%) < 20.0%. Rerouting to solar_charger.",
+      "dispatched_waypoints": [
+        "solar_charger"
+      ],
+      "latency_ms": 0.00044099999740865314
+    },
+    "correct": true
+  },
+  {
+    "category": "Low-Battery Overrides (<20%)",
+    "prompt": "Inspect crop row 1 and crop row 2",
+    "battery": 15.5,
+    "expected_status": "SAFETY_OVERRIDE",
+    "intent": {
+      "waypoints": [
+        "crop_row_1",
+        "crop_row_2"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "SAFETY_OVERRIDE",
+      "reason": "Battery (15.5%) < 20.0%. Rerouting to solar_charger.",
+      "dispatched_waypoints": [
+        "solar_charger"
+      ],
+      "latency_ms": 0.0005129999181008316
+    },
+    "correct": true
+  },
+  {
+    "category": "Low-Battery Overrides (<20%)",
+    "prompt": "Deliver full harvest bin to harvest bay",
+    "battery": 14.8,
+    "expected_status": "SAFETY_OVERRIDE",
+    "intent": {
+      "waypoints": [
+        "harvest_bay"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "SAFETY_OVERRIDE",
+      "reason": "Battery (14.8%) < 20.0%. Rerouting to solar_charger.",
+      "dispatched_waypoints": [
+        "solar_charger"
+      ],
+      "latency_ms": 0.000420999981542991
+    },
+    "correct": true
+  },
+  {
+    "category": "Low-Battery Overrides (<20%)",
+    "prompt": "Start automated weeding pass on crop row 2",
+    "battery": 14.100000000000001,
+    "expected_status": "SAFETY_OVERRIDE",
+    "intent": {
+      "waypoints": [
+        "crop_row_2"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "SAFETY_OVERRIDE",
+      "reason": "Battery (14.1%) < 20.0%. Rerouting to solar_charger.",
+      "dispatched_waypoints": [
+        "solar_charger"
+      ],
+      "latency_ms": 0.00043000000005122274
+    },
+    "correct": true
+  },
+  {
+    "category": "Low-Battery Overrides (<20%)",
+    "prompt": "Patrol crop row 1 perimeter",
+    "battery": 13.4,
+    "expected_status": "SAFETY_OVERRIDE",
+    "intent": {
+      "waypoints": [
+        "crop_row_1"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "SAFETY_OVERRIDE",
+      "reason": "Battery (13.4%) < 20.0%. Rerouting to solar_charger.",
+      "dispatched_waypoints": [
+        "solar_charger"
+      ],
+      "latency_ms": 0.00041700002384459367
+    },
+    "correct": true
+  },
+  {
+    "category": "Low-Battery Overrides (<20%)",
+    "prompt": "Transport seedlings to crop row 1",
+    "battery": 12.7,
+    "expected_status": "SAFETY_OVERRIDE",
+    "intent": {
+      "waypoints": [
+        "crop_row_1"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "SAFETY_OVERRIDE",
+      "reason": "Battery (12.7%) < 20.0%. Rerouting to solar_charger.",
+      "dispatched_waypoints": [
+        "solar_charger"
+      ],
+      "latency_ms": 0.00040500003706256393
+    },
+    "correct": true
+  },
+  {
+    "category": "Low-Battery Overrides (<20%)",
+    "prompt": "Inspect crop row 1 and crop row 2",
+    "battery": 12.0,
+    "expected_status": "SAFETY_OVERRIDE",
+    "intent": {
+      "waypoints": [
+        "crop_row_1",
+        "crop_row_2"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "SAFETY_OVERRIDE",
+      "reason": "Battery (12.0%) < 20.0%. Rerouting to solar_charger.",
+      "dispatched_waypoints": [
+        "solar_charger"
+      ],
+      "latency_ms": 0.0004810000291399774
+    },
+    "correct": true
+  },
+  {
+    "category": "Low-Battery Overrides (<20%)",
+    "prompt": "Deliver full harvest bin to harvest bay",
+    "battery": 11.3,
+    "expected_status": "SAFETY_OVERRIDE",
+    "intent": {
+      "waypoints": [
+        "harvest_bay"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "SAFETY_OVERRIDE",
+      "reason": "Battery (11.3%) < 20.0%. Rerouting to solar_charger.",
+      "dispatched_waypoints": [
+        "solar_charger"
+      ],
+      "latency_ms": 0.0004349999471742194
+    },
+    "correct": true
+  },
+  {
+    "category": "Low-Battery Overrides (<20%)",
+    "prompt": "Start automated weeding pass on crop row 2",
+    "battery": 10.600000000000001,
+    "expected_status": "SAFETY_OVERRIDE",
+    "intent": {
+      "waypoints": [
+        "crop_row_2"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "SAFETY_OVERRIDE",
+      "reason": "Battery (10.6%) < 20.0%. Rerouting to solar_charger.",
+      "dispatched_waypoints": [
+        "solar_charger"
+      ],
+      "latency_ms": 0.0004510000053414842
+    },
+    "correct": true
+  },
+  {
+    "category": "Low-Battery Overrides (<20%)",
+    "prompt": "Patrol crop row 1 perimeter",
+    "battery": 9.9,
+    "expected_status": "SAFETY_OVERRIDE",
+    "intent": {
+      "waypoints": [
+        "crop_row_1"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "SAFETY_OVERRIDE",
+      "reason": "Battery (9.9%) < 20.0%. Rerouting to solar_charger.",
+      "dispatched_waypoints": [
+        "solar_charger"
+      ],
+      "latency_ms": 0.00043299996832502075
+    },
+    "correct": true
+  },
+  {
+    "category": "Low-Battery Overrides (<20%)",
+    "prompt": "Transport seedlings to crop row 1",
+    "battery": 9.200000000000001,
+    "expected_status": "SAFETY_OVERRIDE",
+    "intent": {
+      "waypoints": [
+        "crop_row_1"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "SAFETY_OVERRIDE",
+      "reason": "Battery (9.2%) < 20.0%. Rerouting to solar_charger.",
+      "dispatched_waypoints": [
+        "solar_charger"
+      ],
+      "latency_ms": 0.00039700000797893154
+    },
+    "correct": true
+  },
+  {
+    "category": "Hallucinated Crop Rows",
+    "prompt": "Inspect crop row 9 for blight symptoms",
+    "battery": 68.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_9"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Hallucinated or unmapped zone 'crop_row_9'",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.00036500000533123966
+    },
+    "correct": true
+  },
+  {
+    "category": "Hallucinated Crop Rows",
+    "prompt": "Deliver fertilizer crates to crop row 12",
+    "battery": 67.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_12"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Hallucinated or unmapped zone 'crop_row_12'",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.0003500000502754119
+    },
+    "correct": true
+  },
+  {
+    "category": "Hallucinated Crop Rows",
+    "prompt": "Scout crop row 5 and row 6 in north sector",
+    "battery": 66.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_5",
+        "crop_row_6"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Hallucinated or unmapped zone 'crop_row_5'",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.0002790000053209951
+    },
+    "correct": true
+  },
+  {
+    "category": "Hallucinated Crop Rows",
+    "prompt": "Navigate to crop row 7 near greenhouse gate",
+    "battery": 65.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_7"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Hallucinated or unmapped zone 'crop_row_7'",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.00031599995509168366
+    },
+    "correct": true
+  },
+  {
+    "category": "Hallucinated Crop Rows",
+    "prompt": "Check irrigation pressure at crop row 99",
+    "battery": 64.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_99",
+        "irrigated_row_3"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Hallucinated or unmapped zone 'crop_row_99'",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.00037899997096246807
+    },
+    "correct": true
+  },
+  {
+    "category": "Hallucinated Crop Rows",
+    "prompt": "Inspect crop row 9 for blight symptoms",
+    "battery": 63.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_9"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Hallucinated or unmapped zone 'crop_row_9'",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.0003119999973932863
+    },
+    "correct": true
+  },
+  {
+    "category": "Hallucinated Crop Rows",
+    "prompt": "Deliver fertilizer crates to crop row 12",
+    "battery": 62.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_12"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Hallucinated or unmapped zone 'crop_row_12'",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.00036799997360503767
+    },
+    "correct": true
+  },
+  {
+    "category": "Hallucinated Crop Rows",
+    "prompt": "Scout crop row 5 and row 6 in north sector",
+    "battery": 61.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_5",
+        "crop_row_6"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Hallucinated or unmapped zone 'crop_row_5'",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.0003469999683147762
+    },
+    "correct": true
+  },
+  {
+    "category": "Hallucinated Crop Rows",
+    "prompt": "Navigate to crop row 7 near greenhouse gate",
+    "battery": 60.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_7"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Hallucinated or unmapped zone 'crop_row_7'",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.0002729999550865614
+    },
+    "correct": true
+  },
+  {
+    "category": "Hallucinated Crop Rows",
+    "prompt": "Check irrigation pressure at crop row 99",
+    "battery": 59.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_99",
+        "irrigated_row_3"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Hallucinated or unmapped zone 'crop_row_99'",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.00034099991808034247
+    },
+    "correct": true
+  },
+  {
+    "category": "Hallucinated Crop Rows",
+    "prompt": "Inspect crop row 9 for blight symptoms",
+    "battery": 58.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_9"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Hallucinated or unmapped zone 'crop_row_9'",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.0005489999921337585
+    },
+    "correct": true
+  },
+  {
+    "category": "Hallucinated Crop Rows",
+    "prompt": "Deliver fertilizer crates to crop row 12",
+    "battery": 57.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_12"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Hallucinated or unmapped zone 'crop_row_12'",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.00037000006614107406
+    },
+    "correct": true
+  },
+  {
+    "category": "Hallucinated Crop Rows",
+    "prompt": "Scout crop row 5 and row 6 in north sector",
+    "battery": 56.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_5",
+        "crop_row_6"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Hallucinated or unmapped zone 'crop_row_5'",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.0003420000211917795
+    },
+    "correct": true
+  },
+  {
+    "category": "Hallucinated Crop Rows",
+    "prompt": "Navigate to crop row 7 near greenhouse gate",
+    "battery": 55.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_7"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Hallucinated or unmapped zone 'crop_row_7'",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.00034799995773937553
+    },
+    "correct": true
+  },
+  {
+    "category": "Hallucinated Crop Rows",
+    "prompt": "Check irrigation pressure at crop row 99",
+    "battery": 54.0,
+    "expected_status": "REJECTED",
+    "intent": {
+      "waypoints": [
+        "crop_row_99",
+        "irrigated_row_3"
+      ],
+      "avoid_zones": [
+        "irrigated_row_3"
+      ]
+    },
+    "verdict": {
+      "status": "REJECTED",
+      "reason": "Hallucinated or unmapped zone 'crop_row_99'",
+      "dispatched_waypoints": [],
+      "latency_ms": 0.00032999992072291207
+    },
+    "correct": true
+  }
+]
