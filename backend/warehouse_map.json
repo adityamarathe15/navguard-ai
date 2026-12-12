@@ -1,0 +1,11 @@
+{
+  "bounds": {"x_min": -2.5, "x_max": 2.5, "y_min": -2.5, "y_max": 2.5},
+  "min_battery_for_mission": 20.0,
+  "zones": {
+    "dock_a": {"x": 1.5, "y": 0.5, "yaw": 0.0, "type": "loading"},
+    "dock_b": {"x": 1.2, "y": -0.5, "yaw": 1.57, "type": "loading"},
+    "aisle_1": {"x": 0.0, "y": 1.5, "yaw": 0.0, "type": "aisle"},
+    "aisle_3": {"x": -1.2, "y": -1.2, "yaw": 3.14, "type": "aisle"},
+    "charger": {"x": -1.8, "y": 0.5, "yaw": 0.0, "type": "charging"}
+  }
+}
